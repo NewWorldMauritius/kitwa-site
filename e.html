@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KiTwa · Inscription à un événement</title>
+<style>
+  :root {
+    --navy: #12304A; --turquoise-text: #0A8796; --coral: #F2603F;
+    --ivory: #FFF8EE; --lagoon: #E3F4F6; --text-2: #4A5B6A;
+  }
+  body {
+    margin: 0; background: var(--ivory); color: var(--navy);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 460px; margin: 0 auto; padding: 32px 20px 48px; text-align: center; }
+  .brand { font-size: 36px; font-weight: 800; letter-spacing: -.5px; margin: 0; }
+  .brand .twa { color: var(--turquoise-text); }
+  .tagline { margin: 0 0 28px; color: var(--text-2); }
+  h1 { font-size: 24px; margin: 0 0 8px; }
+  .code {
+    display: inline-block; margin: 8px 0 20px; padding: 10px 18px; border-radius: 12px;
+    background: var(--lagoon); font: 700 26px/1.2 ui-monospace, Menlo, Consolas, monospace;
+    letter-spacing: 3px;
+  }
+  .button {
+    display: block; padding: 16px; border-radius: 14px; background: var(--coral);
+    color: #fff; font-weight: 700; text-decoration: none; margin: 8px 0 24px;
+  }
+  .help { color: var(--text-2); font-size: 15px; text-align: left; }
+  .help li { margin: 6px 0; }
+  hr { border: none; border-top: 1px solid #E6DCCB; margin: 32px 0; }
+  .lang a { color: var(--turquoise-text); }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Ki<span class="twa">Twa</span></p>
+  <p class="tagline" data-fr="le trombi des expats" data-en="the expat yearbook">le trombi des expats</p>
+
+  <h1 data-fr="Tu es invité·e à un événement !" data-en="You're invited to an event!">Tu es invité·e à un événement !</h1>
+  <p data-fr="Ton code d'inscription :" data-en="Your sign-up code:">Ton code d'inscription :</p>
+  <div class="code" id="code">—</div>
+
+  <a class="button" id="open" href="#" data-fr="Ouvrir dans KiTwa" data-en="Open in KiTwa">Ouvrir dans KiTwa</a>
+
+  <ol class="help">
+    <li data-fr="Tu as KiTwa : touche le bouton ci-dessus, l'inscription s'ouvre directement."
+        data-en="Got KiTwa? Tap the button above and the sign-up page opens.">Tu as KiTwa : touche le bouton ci-dessus, l'inscription s'ouvre directement.</li>
+    <li data-fr="Sinon, dans KiTwa : onglet Événements → « J'ai un code », puis saisis le code."
+        data-en="Otherwise, in KiTwa: Events tab → “I have a code”, then enter it.">Sinon, dans KiTwa : onglet Événements → « J'ai un code », puis saisis le code.</li>
+    <li data-fr="Pas encore KiTwa ? L'app arrive bientôt sur l'App Store et Google Play ; garde ce lien."
+        data-en="No KiTwa yet? The app is coming soon to the App Store and Google Play; keep this link.">Pas encore KiTwa ? L'app arrive bientôt sur l'App Store et Google Play ; garde ce lien.</li>
+  </ol>
+
+  <hr>
+  <p class="lang"><a href="#" id="toggle">English</a> · <a href="confidentialite.html" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a></p>
+</main>
+<script>
+  // Le code vient du lien (?c=…) ; seuls les caractères d'un code KiTwa sont gardés.
+  const raw = new URLSearchParams(location.search).get('c') || '';
+  const code = raw.toUpperCase().replace(/[^A-HJ-NP-Z2-9]/g, '').slice(0, 8);
+  document.getElementById('code').textContent = code || '—';
+  const open = document.getElementById('open');
+  if (code.length === 8) open.href = 'kitwa://kitwa/e/' + code;
+  else open.style.display = 'none';
+
+  let lang = (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+  function apply() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-fr]').forEach(el => { el.textContent = el.dataset[lang]; });
+    document.getElementById('toggle').textContent = lang === 'fr' ? 'English' : 'Français';
+  }
+  document.getElementById('toggle').addEventListener('click', e => {
+    e.preventDefault(); lang = lang === 'fr' ? 'en' : 'fr'; apply();
+  });
+  apply();
+</script>
+</body>
+</html>
