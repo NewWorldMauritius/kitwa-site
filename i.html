@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KiTwa · Le trombi des expats à Maurice</title>
+<meta name="description" content="Un QR, et tu n'oublies plus jamais un prénom.">
+<!-- Aperçu du lien dans WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="KiTwa, le trombi des expats à Maurice">
+<meta property="og:description" content="Un QR, et tu n'oublies plus jamais un prénom.">
+<meta property="og:url" content="https://newworldmauritius.github.io/kitwa-site/i.html">
+<meta property="og:image" content="https://newworldmauritius.github.io/kitwa-site/apercu.jpg">
+<style>
+  :root {
+    --green: #08453A; --gold: #D6A347; --gold-light: #F3CB7C; --ink: #0D2B3A;
+    --soft: #4A6470; --cream: #FBF7EF; --sage: #E8F1EC; --line: #E3DCCB;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font: 17px/1.5 "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 480px; margin: 0 auto; padding: 24px 20px 48px; }
+  .hero { display: block; width: 100%; height: auto; border-radius: 20px; }
+  h1 {
+    font: 400 32px/1.15 "DM Serif Display", Georgia, serif;
+    color: var(--green); margin: 24px 0 8px; text-wrap: balance;
+  }
+  .lead { margin: 0 0 24px; }
+  .button {
+    display: block; padding: 15px 20px; border-radius: 999px; background: var(--green);
+    color: #fff; font-weight: 700; text-align: center; text-decoration: none; margin: 0 0 12px;
+  }
+  .button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .soon { background: var(--sage); border-radius: 20px; padding: 16px 20px; margin: 0 0 24px; }
+  .soon strong { display: block; color: var(--green); font-size: 19px; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 14px 0; border-top: 1px solid var(--line); }
+  li strong { display: block; color: var(--green); }
+  footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
+  footer a { color: var(--green); }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <img class="hero" id="hero" src="apercu.jpg" width="1024" height="500" alt="KiTwa">
+
+  <h1 data-fr="Tu n'oublieras plus jamais un prénom." data-en="Never blank on a name again.">Tu n'oublieras plus jamais un prénom.</h1>
+  <p class="lead"
+     data-fr="Quelqu'un t'invite sur KiTwa, le trombi des expats à Maurice."
+     data-en="Someone's inviting you to KiTwa, the expat yearbook for Mauritius.">Quelqu'un t'invite sur KiTwa, le trombi des expats à Maurice.</p>
+
+  <a class="button" id="android" href="#" hidden data-fr="Installer sur Android" data-en="Get it on Android">Installer sur Android</a>
+  <a class="button" id="ios" href="#" hidden data-fr="Installer sur iPhone" data-en="Get it on iPhone">Installer sur iPhone</a>
+  <div class="soon" id="soon">
+    <strong data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</strong>
+    <span data-fr="KiTwa arrive sur Google Play et l'App Store. Garde ce lien : le bouton d'installation apparaîtra ici."
+          data-en="KiTwa is on its way to Google Play and the App Store. Keep this link: the install button will show up right here.">KiTwa arrive sur Google Play et l'App Store. Garde ce lien : le bouton d'installation apparaîtra ici.</span>
+  </div>
+
+  <ul>
+    <li><strong data-fr="Un QR, deux fiches" data-en="One QR, two profiles">Un QR, deux fiches</strong>
+      <span data-fr="Montre ton QR, l'autre le scanne : chacun reçoit la fiche de l'autre."
+            data-en="Show your QR code, they scan it, and you each get the other's profile.">Montre ton QR, l'autre le scanne : chacun reçoit la fiche de l'autre.</span></li>
+    <li><strong data-fr="Des événements près de chez toi" data-en="Things to do near you">Des événements près de chez toi</strong>
+      <span data-fr="Rando, padel, apéro : inscris-toi et retrouve ensuite qui était là, si chacun est d'accord."
+            data-en="Hikes, padel, drinks: sign up, then see who was there, if they're happy to be seen.">Rando, padel, apéro : inscris-toi et retrouve ensuite qui était là, si chacun est d'accord.</span></li>
+    <li><strong data-fr="Tu choisis qui voit quoi" data-en="You choose who sees what">Tu choisis qui voit quoi</strong>
+      <span data-fr="Ton numéro WhatsApp n'est jamais montré sans ton accord."
+            data-en="Your WhatsApp number is never shown without your OK.">Ton numéro WhatsApp n'est jamais montré sans ton accord.</span></li>
+  </ul>
+
+  <footer>
+    <span data-fr="Réservé aux 18 ans et plus." data-en="For ages 18 and over.">Réservé aux 18 ans et plus.</span><br>
+    <a href="#" id="toggle">English</a> · <a id="privacy" href="confidentialite.html" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+  </footer>
+</main>
+<script>
+  // À remplir quand l'app est publiée ; vide = « Bientôt disponible ».
+  const STORES = { android: '', ios: '' };
+  let any = false;
+  for (const [id, url] of Object.entries(STORES)) {
+    if (!url) continue;
+    const a = document.getElementById(id);
+    a.href = url; a.hidden = false; any = true;
+  }
+  document.getElementById('soon').hidden = any;
+
+  let lang = (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+  function apply() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-fr]').forEach(el => { el.textContent = el.dataset[lang]; });
+    document.getElementById('hero').src = lang === 'fr' ? 'apercu.jpg' : 'apercu-en.jpg';
+    document.getElementById('privacy').href = 'confidentialite.html' + (lang === 'fr' ? '' : '#en');
+    document.getElementById('toggle').textContent = lang === 'fr' ? 'English' : 'Français';
+  }
+  document.getElementById('toggle').addEventListener('click', e => {
+    e.preventDefault(); lang = lang === 'fr' ? 'en' : 'fr'; apply();
+  });
+  apply();
+</script>
+</body>
+</html>
