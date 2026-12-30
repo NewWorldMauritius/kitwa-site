@@ -33,6 +33,7 @@
     display: block; padding: 15px 20px; border-radius: 999px; background: var(--green);
     color: #fff; font-weight: 700; text-align: center; text-decoration: none; margin: 0 0 12px;
   }
+  .second { background: transparent; color: var(--green); border: 2px solid var(--green); }
   .button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   .soon { background: var(--sage); border-radius: 20px; padding: 16px 20px; margin: 0 0 24px; }
   .soon strong { display: block; color: var(--green); font-size: 19px; }
@@ -59,13 +60,29 @@
 
   <a class="button" id="android" href="#" hidden data-fr="Installer sur Android" data-en="Get it on Android">Installer sur Android</a>
   <a class="button" id="ios" href="#" hidden data-fr="Installer sur iPhone" data-en="Get it on iPhone">Installer sur iPhone</a>
+  <div id="web" hidden>
+    <a class="button" id="webOpen" href="app/" data-fr="Ouvrir KiTwa" data-en="Open KiTwa">Ouvrir KiTwa</a>
+    <p class="meta" data-fr="Sans store ni fichier à télécharger : KiTwa s'ouvre dans ton navigateur." data-en="No store, no file to download: KiTwa opens in your browser.">Sans store ni fichier à télécharger : KiTwa s'ouvre dans ton navigateur.</p>
+    <div class="soon">
+      <strong data-fr="Pour l'avoir sur ton écran d'accueil" data-en="To keep it on your home screen">Pour l'avoir sur ton écran d'accueil</strong>
+      <ol id="webAndroid">
+        <li data-fr="Ouvre KiTwa avec le bouton ci-dessus." data-en="Open KiTwa with the button above.">Ouvre KiTwa avec le bouton ci-dessus.</li>
+        <li data-fr="Touche « Installer » en bas de l'écran. S'il n'apparaît pas : menu ⋮ de Chrome, puis « Ajouter à l'écran d'accueil »." data-en="Tap “Install” at the bottom of the screen. If it isn't there: Chrome's ⋮ menu, then “Add to Home screen”.">Touche « Installer » en bas de l'écran. S'il n'apparaît pas : menu ⋮ de Chrome, puis « Ajouter à l'écran d'accueil ».</li>
+      </ol>
+      <ol id="webIphone" hidden>
+        <li data-fr="Ouvre cette page dans Safari, puis touche « Ouvrir KiTwa »." data-en="Open this page in Safari, then tap “Open KiTwa”.">Ouvre cette page dans Safari, puis touche « Ouvrir KiTwa ».</li>
+        <li data-fr="Touche Partager (le carré avec une flèche), puis « Sur l'écran d'accueil »." data-en="Tap Share (the square with an arrow), then “Add to Home Screen”.">Touche Partager (le carré avec une flèche), puis « Sur l'écran d'accueil ».</li>
+        <li data-fr="Ouvre KiTwa depuis son icône, et connecte-toi avec ton numéro WhatsApp." data-en="Open KiTwa from its icon and sign in with your WhatsApp number.">Ouvre KiTwa depuis son icône, et connecte-toi avec ton numéro WhatsApp.</li>
+      </ol>
+    </div>
+  </div>
   <div id="trial" hidden>
-    <a class="button" id="apk" href="#" data-fr="Télécharger pour Android" data-en="Download for Android">Télécharger pour Android</a>
+    <a class="button second" id="apk" href="#" data-fr="Ou télécharger l'app Android" data-en="Or download the Android app">Ou télécharger l'app Android</a>
     <p class="meta" id="apkMeta"></p>
     <div class="soon">
       <strong data-fr="Comment l'installer" data-en="How to install it">Comment l'installer</strong>
       <ol>
-        <li data-fr="Touche « Télécharger pour Android ». Si le navigateur demande une confirmation, accepte." data-en="Tap “Download for Android”. If your browser asks you to confirm, accept.">Touche « Télécharger pour Android ». Si le navigateur demande une confirmation, accepte.</li>
+        <li data-fr="Touche « Ou télécharger l'app Android ». Si le navigateur demande une confirmation, accepte." data-en="Tap “Or download the Android app”. If your browser asks you to confirm, accept.">Touche « Ou télécharger l'app Android ». Si le navigateur demande une confirmation, accepte.</li>
         <li data-fr="Ouvre le fichier KiTwa.apk une fois téléchargé (dans la notification, ou dans « Téléchargements »)." data-en="Open KiTwa.apk once it's downloaded (from the notification, or in “Downloads”).">Ouvre le fichier KiTwa.apk une fois téléchargé (dans la notification, ou dans « Téléchargements »).</li>
         <li data-fr="La première fois, Android demande d'autoriser ton navigateur à installer des applis : autorise-le, puis reviens en arrière." data-en="The first time, Android asks you to let your browser install apps: allow it, then go back.">La première fois, Android demande d'autoriser ton navigateur à installer des applis : autorise-le, puis reviens en arrière.</li>
         <li data-fr="Touche « Installer », puis ouvre KiTwa. Tu te connectes avec ton numéro WhatsApp." data-en="Tap “Install”, then open KiTwa. You sign in with your WhatsApp number.">Touche « Installer », puis ouvre KiTwa. Tu te connectes avec ton numéro WhatsApp.</li>
@@ -73,10 +90,6 @@
       <p data-fr="Téléphone Samsung : si l'installation est bloquée, va dans Paramètres → Sécurité et confidentialité → Blocage auto, désactive-le le temps d'installer KiTwa, puis réactive-le." data-en="Samsung phone: if the installation is blocked, go to Settings → Security and privacy → Auto Blocker, turn it off while you install KiTwa, then turn it back on.">Téléphone Samsung : si l'installation est bloquée, va dans Paramètres → Sécurité et confidentialité → Blocage auto, désactive-le le temps d'installer KiTwa, puis réactive-le.</p>
       <p data-fr="Version d'essai, avant Google Play : elle ne se met pas à jour toute seule. Pour la mettre à jour, reviens sur cette page et installe par-dessus. Télécharge KiTwa seulement ici." data-en="Trial version, ahead of Google Play: it won't update by itself. To update, come back to this page and install over the top. Only download KiTwa from here.">Version d'essai, avant Google Play : elle ne se met pas à jour toute seule. Pour la mettre à jour, reviens sur cette page et installe par-dessus. Télécharge KiTwa seulement ici.</p>
     </div>
-  </div>
-  <div class="soon" id="iphone" hidden>
-    <strong data-fr="Sur iPhone, bientôt" data-en="On iPhone, coming soon">Sur iPhone, bientôt</strong>
-    <span data-fr="KiTwa existe pour l'instant sur Android seulement. Garde ce lien : le bouton pour iPhone apparaîtra ici." data-en="KiTwa is only on Android for now. Keep this link: the iPhone button will show up right here.">KiTwa existe pour l'instant sur Android seulement. Garde ce lien : le bouton pour iPhone apparaîtra ici.</span>
   </div>
   <div class="soon" id="soon">
     <strong data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</strong>
@@ -122,9 +135,13 @@
   if (trial) {
     document.getElementById('apk').href = TRIAL.url;
     document.getElementById('trial').hidden = iphone;
-    document.getElementById('iphone').hidden = !!STORES.ios;
   }
-  document.getElementById('soon').hidden = any || trial;
+  // App web, installable depuis le navigateur ; false pour la retirer.
+  const WEB = true;
+  document.getElementById('web').hidden = !WEB;
+  document.getElementById('webAndroid').hidden = iphone;
+  document.getElementById('webIphone').hidden = !iphone;
+  document.getElementById('soon').hidden = any || trial || WEB;
 
   let lang = (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
   function apply() {

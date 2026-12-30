@@ -1,0 +1,345 @@
+[
+ {
+  "id": "grand_baie",
+  "fr": "Grand Baie",
+  "en": "Grand Baie",
+  "lat": -20.013,
+  "lon": 57.581
+ },
+ {
+  "id": "pereybere",
+  "fr": "Pereybère",
+  "en": "Pereybère",
+  "lat": -19.995,
+  "lon": 57.592
+ },
+ {
+  "id": "cap_malheureux",
+  "fr": "Cap Malheureux",
+  "en": "Cap Malheureux",
+  "lat": -19.984,
+  "lon": 57.614
+ },
+ {
+  "id": "trou_aux_biches",
+  "fr": "Trou aux Biches",
+  "en": "Trou aux Biches",
+  "lat": -20.04,
+  "lon": 57.543
+ },
+ {
+  "id": "mont_choisy",
+  "fr": "Mont Choisy",
+  "en": "Mont Choisy",
+  "lat": -20.02,
+  "lon": 57.556
+ },
+ {
+  "id": "pointe_aux_canonniers",
+  "fr": "Pointe aux Canonniers",
+  "en": "Pointe aux Canonniers",
+  "lat": -20.003,
+  "lon": 57.565
+ },
+ {
+  "id": "calodyne",
+  "fr": "Calodyne",
+  "en": "Calodyne",
+  "lat": -20.003,
+  "lon": 57.645
+ },
+ {
+  "id": "goodlands",
+  "fr": "Goodlands",
+  "en": "Goodlands",
+  "lat": -20.035,
+  "lon": 57.643
+ },
+ {
+  "id": "pamplemousses",
+  "fr": "Pamplemousses",
+  "en": "Pamplemousses",
+  "lat": -20.104,
+  "lon": 57.57
+ },
+ {
+  "id": "balaclava",
+  "fr": "Balaclava",
+  "en": "Balaclava",
+  "lat": -20.085,
+  "lon": 57.513
+ },
+ {
+  "id": "port_louis",
+  "fr": "Port-Louis",
+  "en": "Port Louis",
+  "lat": -20.162,
+  "lon": 57.499
+ },
+ {
+  "id": "moka",
+  "fr": "Moka",
+  "en": "Moka",
+  "lat": -20.219,
+  "lon": 57.496
+ },
+ {
+  "id": "saint_pierre",
+  "fr": "Saint-Pierre",
+  "en": "Saint Pierre",
+  "lat": -20.217,
+  "lon": 57.521
+ },
+ {
+  "id": "beau_bassin_rose_hill",
+  "fr": "Beau Bassin – Rose Hill",
+  "en": "Beau Bassin – Rose Hill",
+  "lat": -20.233,
+  "lon": 57.468
+ },
+ {
+  "id": "quatre_bornes",
+  "fr": "Quatre Bornes",
+  "en": "Quatre Bornes",
+  "lat": -20.266,
+  "lon": 57.479
+ },
+ {
+  "id": "vacoas_phoenix",
+  "fr": "Vacoas – Phoenix",
+  "en": "Vacoas – Phoenix",
+  "lat": -20.293,
+  "lon": 57.49
+ },
+ {
+  "id": "curepipe",
+  "fr": "Curepipe",
+  "en": "Curepipe",
+  "lat": -20.318,
+  "lon": 57.526
+ },
+ {
+  "id": "floreal",
+  "fr": "Floréal",
+  "en": "Floréal",
+  "lat": -20.306,
+  "lon": 57.508
+ },
+ {
+  "id": "ebene",
+  "fr": "Ébène",
+  "en": "Ebene",
+  "lat": -20.244,
+  "lon": 57.49
+ },
+ {
+  "id": "flic_en_flac",
+  "fr": "Flic en Flac",
+  "en": "Flic en Flac",
+  "lat": -20.274,
+  "lon": 57.363
+ },
+ {
+  "id": "wolmar",
+  "fr": "Wolmar",
+  "en": "Wolmar",
+  "lat": -20.3,
+  "lon": 57.368
+ },
+ {
+  "id": "tamarin",
+  "fr": "Tamarin",
+  "en": "Tamarin",
+  "lat": -20.326,
+  "lon": 57.371
+ },
+ {
+  "id": "riviere_noire",
+  "fr": "Rivière Noire",
+  "en": "Black River",
+  "lat": -20.361,
+  "lon": 57.372
+ },
+ {
+  "id": "la_gaulette",
+  "fr": "La Gaulette",
+  "en": "La Gaulette",
+  "lat": -20.428,
+  "lon": 57.358
+ },
+ {
+  "id": "le_morne",
+  "fr": "Le Morne",
+  "en": "Le Morne",
+  "lat": -20.456,
+  "lon": 57.312
+ },
+ {
+  "id": "chamarel",
+  "fr": "Chamarel",
+  "en": "Chamarel",
+  "lat": -20.428,
+  "lon": 57.387
+ },
+ {
+  "id": "albion",
+  "fr": "Albion",
+  "en": "Albion",
+  "lat": -20.213,
+  "lon": 57.402
+ },
+ {
+  "id": "souillac",
+  "fr": "Souillac",
+  "en": "Souillac",
+  "lat": -20.517,
+  "lon": 57.517
+ },
+ {
+  "id": "bel_ombre",
+  "fr": "Bel Ombre",
+  "en": "Bel Ombre",
+  "lat": -20.503,
+  "lon": 57.404
+ },
+ {
+  "id": "blue_bay",
+  "fr": "Blue Bay",
+  "en": "Blue Bay",
+  "lat": -20.444,
+  "lon": 57.713
+ },
+ {
+  "id": "mahebourg",
+  "fr": "Mahébourg",
+  "en": "Mahebourg",
+  "lat": -20.408,
+  "lon": 57.7
+ },
+ {
+  "id": "belle_mare",
+  "fr": "Belle Mare",
+  "en": "Belle Mare",
+  "lat": -20.192,
+  "lon": 57.772
+ },
+ {
+  "id": "trou_d_eau_douce",
+  "fr": "Trou d'Eau Douce",
+  "en": "Trou d'Eau Douce",
+  "lat": -20.243,
+  "lon": 57.787
+ },
+ {
+  "id": "poste_de_flacq",
+  "fr": "Poste de Flacq",
+  "en": "Poste de Flacq",
+  "lat": -20.163,
+  "lon": 57.735
+ },
+ {
+  "id": "centre_de_flacq",
+  "fr": "Centre de Flacq",
+  "en": "Centre de Flacq",
+  "lat": -20.189,
+  "lon": 57.717
+ },
+ {
+  "id": "roches_noires",
+  "fr": "Roches Noires",
+  "en": "Roches Noires",
+  "lat": -20.113,
+  "lon": 57.717
+ },
+ {
+  "id": "rodrigues",
+  "fr": "Rodrigues",
+  "en": "Rodrigues",
+  "lat": -19.7,
+  "lon": 63.42
+ },
+ {
+  "id": "triolet",
+  "fr": "Triolet",
+  "en": "Triolet",
+  "lat": -20.054,
+  "lon": 57.545
+ },
+ {
+  "id": "grand_gaube",
+  "fr": "Grand Gaube",
+  "en": "Grand Gaube",
+  "lat": -20.006,
+  "lon": 57.661
+ },
+ {
+  "id": "riviere_du_rempart",
+  "fr": "Rivière du Rempart",
+  "en": "Rivière du Rempart",
+  "lat": -20.103,
+  "lon": 57.685
+ },
+ {
+  "id": "terre_rouge",
+  "fr": "Terre Rouge",
+  "en": "Terre Rouge",
+  "lat": -20.126,
+  "lon": 57.524
+ },
+ {
+  "id": "pailles",
+  "fr": "Pailles",
+  "en": "Pailles",
+  "lat": -20.192,
+  "lon": 57.488
+ },
+ {
+  "id": "bambous",
+  "fr": "Bambous",
+  "en": "Bambous",
+  "lat": -20.257,
+  "lon": 57.406
+ },
+ {
+  "id": "cascavelle",
+  "fr": "Cascavelle",
+  "en": "Cascavelle",
+  "lat": -20.288,
+  "lon": 57.405
+ },
+ {
+  "id": "rose_belle",
+  "fr": "Rose Belle",
+  "en": "Rose Belle",
+  "lat": -20.402,
+  "lon": 57.597
+ },
+ {
+  "id": "plaine_magnien",
+  "fr": "Plaine Magnien",
+  "en": "Plaine Magnien",
+  "lat": -20.43,
+  "lon": 57.669
+ },
+ {
+  "id": "riviere_des_anguilles",
+  "fr": "Rivière des Anguilles",
+  "en": "Rivière des Anguilles",
+  "lat": -20.485,
+  "lon": 57.55
+ },
+ {
+  "id": "quartier_militaire",
+  "fr": "Quartier Militaire",
+  "en": "Quartier Militaire",
+  "lat": -20.245,
+  "lon": 57.6
+ },
+ {
+  "id": "bel_air",
+  "fr": "Bel Air Rivière Sèche",
+  "en": "Bel Air Rivière Sèche",
+  "lat": -20.258,
+  "lon": 57.749
+ }
+]

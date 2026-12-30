@@ -45,6 +45,7 @@
   <div class="code" id="code">—</div>
 
   <a class="button" id="open" href="#" data-fr="Ouvrir dans KiTwa" data-en="Open in KiTwa">Ouvrir dans KiTwa</a>
+  <a class="button second" id="openWeb" href="#" data-fr="Ouvrir dans le navigateur" data-en="Open in the browser">Ouvrir dans le navigateur</a>
 
   <ol class="help">
     <li data-fr="Tu as KiTwa : touche le bouton ci-dessus, l'inscription s'ouvre directement."
@@ -66,6 +67,10 @@
   const open = document.getElementById('open');
   if (code.length === 8) open.href = 'kitwa://kitwa/e/' + code;
   else open.style.display = 'none';
+  // App web : sans installation, sur Android comme sur iPhone.
+  const openWeb = document.getElementById('openWeb');
+  if (code.length === 8) openWeb.href = 'app/#/e/' + code;
+  else openWeb.style.display = 'none';
 
   let lang = (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
   function apply() {

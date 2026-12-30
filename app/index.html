@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <base href="/kitwa-site/app/">
+  <meta charset="UTF-8">
+  <meta name="description" content="KiTwa, le trombi des expats">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#08453A">
+
+  <!-- iPhone : ouverte depuis l'écran d'accueil -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="KiTwa">
+  <link rel="apple-touch-icon" href="icons/Icon-maskable-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>KiTwa</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #FBF7EF; }
+    #loading {
+      position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+      font: 400 44px "DM Serif Display", Georgia, serif; color: #08453A;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      #loading { animation: breathe 1.6s ease-in-out infinite alternate; }
+      @keyframes breathe { to { opacity: .45; } }
+    }
+  </style>
+  <script src="install.js"></script>
+</head>
+<body>
+  <div id="loading" role="status">KiTwa</div>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

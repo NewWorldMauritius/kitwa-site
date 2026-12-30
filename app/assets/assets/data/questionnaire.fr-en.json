@@ -1,0 +1,234 @@
+{
+  "version": "2026-11-15",
+  "notes": {
+    "fr": "Fiche du titulaire « KiTwa ? ». Tout est facultatif. Boutons en bas de chaque page : Suivant, Je passe, Je finis plus tard. Le ton anglais est une adaptation, à faire relire par un rédacteur bilingue.",
+    "en": "Member card 'KiTwa?'. Everything is optional. Buttons on every page: Next, Skip, Finish later."
+  },
+  "buttons": {
+    "next": { "fr": "Suivant", "en": "Next" },
+    "skip": { "fr": "Je passe", "en": "Skip" },
+    "later": { "fr": "Je finis plus tard", "en": "Finish later" },
+    "joker": { "fr": "Joker", "en": "Pass" }
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": { "fr": "« KiTwa ? » Les présentations", "en": "\"KiTwa?\" Let's get acquainted" },
+      "done_message": { "fr": "Bienvenue dans la tribu !", "en": "Welcome to the tribe!" },
+      "questions": [
+        { "id": "Q1", "type": "single", "visibility": "event",
+          "label": { "fr": "Pour commencer, tu es…", "en": "First things first, you are…" },
+          "options": [
+            { "id": "man", "fr": "Un homme", "en": "A man" },
+            { "id": "woman", "fr": "Une femme", "en": "A woman" },
+            { "id": "joker", "fr": "Joker, je garde le mystère", "en": "Pass, I like a bit of mystery" } ] },
+        { "id": "Q2", "type": "single", "visibility": "contacts",
+          "label": { "fr": "Et côté cœur ?", "en": "And on the heart side?" },
+          "options": [
+            { "id": "couple", "fr": "Marié(e) ou en couple", "en": "Married or in a couple" },
+            { "id": "single", "fr": "Célibataire", "en": "Single" },
+            { "id": "joker", "fr": "Joker", "en": "Pass" } ] },
+        { "id": "Q3", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Tu as atterri ici en venant de…", "en": "You landed here from…" },
+          "placeholder": { "fr": "Lyon, via 5 ans à Dubaï", "en": "Manchester, via 5 years in Dubai" } },
+        { "id": "Q4", "type": "duration", "units": ["months", "years"], "visibility": "event",
+          "label": { "fr": "Ça fait combien de temps que tu as les pieds dans le sable ?", "en": "How long have you had your toes in the sand?" },
+          "display": {
+            "fr": { "recent": "Tout frais, arrivé(e) il y a {n} {unit}", "settled": "Mauricien(ne) d'adoption depuis {n} {unit}" },
+            "en": { "recent": "Fresh off the plane, {n} {unit} ago", "settled": "Mauritian at heart for {n} {unit}" } } },
+        { "id": "Q5", "type": "single_from_list", "list": "villages", "visibility": "event",
+          "label": { "fr": "Ton coin de l'île, c'est plutôt vers…", "en": "Your corner of the island is around…" },
+          "rule": "Liste de villages ou quartiers ; jamais d'adresse ni de GPS." },
+        { "id": "Q6", "type": "multi", "visibility": "event",
+          "label": { "fr": "Qu'est-ce qui t'a fait craquer pour Maurice ?", "en": "What made you fall for Mauritius?" },
+          "options": [
+            { "id": "job", "fr": "Le boulot", "en": "Work" },
+            { "id": "business", "fr": "Mon entreprise", "en": "My business" },
+            { "id": "retirement", "fr": "La retraite au soleil", "en": "Retiring in the sun" },
+            { "id": "family", "fr": "La famille", "en": "Family" },
+            { "id": "lagoon", "fr": "Le lagon, tout simplement", "en": "The lagoon, obviously" },
+            { "id": "other", "fr": "Autre", "en": "Something else", "free_text": true } ] },
+        { "id": "Q7", "type": "single", "visibility": "contacts",
+          "label": { "fr": "Et tu comptes rester…", "en": "And you're planning to stay…" },
+          "options": [
+            { "id": "months", "fr": "Quelques mois", "en": "A few months" },
+            { "id": "years", "fr": "Quelques années", "en": "A few years" },
+            { "id": "forever", "fr": "Pour de bon", "en": "For good" },
+            { "id": "coconut", "fr": "Demande au cocotier", "en": "Ask the coconut tree" } ] },
+        { "id": "Q8", "type": "single", "visibility": "contacts",
+          "label": { "fr": "Ta tranche d'âge (promis, on ne demande pas l'année)", "en": "Your age bracket (promise, we won't ask the year)" },
+          "options": [
+            { "id": "20-24", "fr": "20-24", "en": "20-24" },
+            { "id": "25-29", "fr": "25-29", "en": "25-29" },
+            { "id": "30-34", "fr": "30-34", "en": "30-34" },
+            { "id": "35-39", "fr": "35-39", "en": "35-39" },
+            { "id": "40-44", "fr": "40-44", "en": "40-44" },
+            { "id": "45-49", "fr": "45-49", "en": "45-49" },
+            { "id": "50-54", "fr": "50-54", "en": "50-54" },
+            { "id": "55-59", "fr": "55-59", "en": "55-59" },
+            { "id": "60-64", "fr": "60-64", "en": "60-64" },
+            { "id": "65-69", "fr": "65-69", "en": "65-69" },
+            { "id": "70-74", "fr": "70-74", "en": "70-74" },
+            { "id": "75+", "fr": "75 et plus", "en": "75 and up" },
+            { "id": "joker", "fr": "Joker", "en": "Pass" } ] }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": { "fr": "La tribu", "en": "The tribe" },
+      "done_message": { "fr": "Noté ! La tribu s'agrandit.", "en": "Got it! The tribe is growing." },
+      "questions": [
+        { "id": "Q9", "type": "children", "visibility": "contacts",
+          "label": { "fr": "Des enfants dans tes bagages ?", "en": "Any kids in your luggage?" },
+          "fields": {
+            "has_children": { "fr": "Non · Oui", "en": "No · Yes" },
+            "count": { "min": 1, "max": 6, "fr": "Combien ?", "en": "How many?" },
+            "per_child": {
+              "age": { "min": 0, "max": 18, "max_label": { "fr": "18 ans et plus", "en": "18 and over" } },
+              "school": { "type": "single_from_list", "list": "schools", "extra_options": [
+                { "id": "home", "fr": "École à la maison", "en": "Home schooling" },
+                { "id": "other", "fr": "Autre", "en": "Other" } ] } } },
+          "rule": "Jamais de prénom d'enfant. L'école n'est jamais un filtre de recherche." },
+        { "id": "Q10", "type": "yes_no_text", "visibility": "contacts",
+          "label": { "fr": "Des grands enfants restés en France ou ailleurs ?", "en": "Grown-up kids back in France or elsewhere?" },
+          "yes_prompt": { "fr": "Oui, à…", "en": "Yes, in…" } },
+        { "id": "Q11", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Un animal dans la famille ?", "en": "A pet in the family?" },
+          "placeholder": { "fr": "un labrador fan de la plage de Mont Choisy", "en": "a labrador obsessed with Mont Choisy beach" } }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": { "fr": "Côté boulot (ou pas)", "en": "Work stuff (or not)" },
+      "done_message": { "fr": "Parfait, on saura qui appeler !", "en": "Perfect, now we know who to call!" },
+      "questions": [
+        { "id": "Q12", "type": "single", "visibility": "event",
+          "label": { "fr": "Ta vie pro en ce moment ?", "en": "Your work life right now?" },
+          "options": [
+            { "id": "working", "fr": "Je travaille", "en": "I'm working" },
+            { "id": "not_working", "fr": "Je ne travaille pas, et je savoure", "en": "Not working, and loving it" },
+            { "id": "project", "fr": "J'y travaille (projet en cours ou à venir)", "en": "Working on it (project in progress or coming up)" },
+            { "id": "joker", "fr": "Joker", "en": "Pass" } ] },
+        { "id": "Q13", "type": "short_text_with_list", "list": "sectors", "max": 240, "visibility": "event",
+          "label": { "fr": "Tu fais quoi, concrètement ? Explique comme à ta grand-mère", "en": "What do you actually do? Explain it like you would to your gran" } },
+        { "id": "Q14", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Le coup de main que tu peux donner les yeux fermés", "en": "The help you could give with your eyes closed" },
+          "placeholder": { "fr": "la compta, les sites web, l'immobilier", "en": "accounting, websites, real estate" } },
+        { "id": "Q15", "type": "multi", "visibility": "event",
+          "label": { "fr": "Tes sujets d'intérêt", "en": "The topics that get you going" },
+          "options": [
+            { "id": "culture", "fr": "Culture, expos, musées", "en": "Culture, exhibitions, museums" },
+            { "id": "music", "fr": "Musique", "en": "Music" },
+            { "id": "cinema", "fr": "Cinéma et séries", "en": "Films and TV shows" },
+            { "id": "books", "fr": "Lecture", "en": "Books" },
+            { "id": "travel", "fr": "Voyages", "en": "Travel" },
+            { "id": "food", "fr": "Cuisine et bonnes tables", "en": "Food and good tables" },
+            { "id": "nature", "fr": "Nature et environnement", "en": "Nature and the environment" },
+            { "id": "wellbeing", "fr": "Bien-être", "en": "Wellbeing" },
+            { "id": "tech", "fr": "Tech et innovation", "en": "Tech and innovation" },
+            { "id": "business", "fr": "Entreprendre", "en": "Starting things up" },
+            { "id": "news", "fr": "Actu et société", "en": "News and society" },
+            { "id": "volunteering", "fr": "Bénévolat et associations", "en": "Volunteering and charities" },
+            { "id": "home", "fr": "Déco, jardin, bricolage", "en": "Home, garden, DIY" },
+            { "id": "other", "fr": "Autre", "en": "Something else", "free_text": true } ] }
+      ]
+    },
+    {
+      "id": "p4",
+      "title": { "fr": "Tes plaisirs", "en": "Your happy place" },
+      "done_message": { "fr": "Noté, on t'attend au prochain padel !", "en": "Noted, see you at the next padel game!" },
+      "questions": [
+        { "id": "Q16", "type": "multi", "visibility": "event",
+          "label": { "fr": "Ce qui remplit ton agenda (ou devrait le remplir)", "en": "What fills your diary (or should)" },
+          "options": [
+            { "id": "padel", "fr": "Padel", "en": "Padel" },
+            { "id": "petanque", "fr": "Pétanque", "en": "Pétanque" },
+            { "id": "water_walking", "fr": "Marche dans l'eau", "en": "Sea walking" },
+            { "id": "kitesurf", "fr": "Kitesurf", "en": "Kitesurfing" },
+            { "id": "windsurf", "fr": "Windsurf", "en": "Windsurfing" },
+            { "id": "fishing", "fr": "Pêche", "en": "Fishing" },
+            { "id": "pilates", "fr": "Pilates", "en": "Pilates" },
+            { "id": "yoga", "fr": "Yoga", "en": "Yoga" },
+            { "id": "gym", "fr": "Gym", "en": "Gym" },
+            { "id": "language_class", "fr": "Cours de langue", "en": "Language classes" },
+            { "id": "hiking", "fr": "Randonnée", "en": "Hiking" },
+            { "id": "dance", "fr": "Danse", "en": "Dancing" },
+            { "id": "parties", "fr": "Soirées", "en": "Nights out" },
+            { "id": "restaurants", "fr": "Restos", "en": "Restaurants" },
+            { "id": "other", "fr": "Autre", "en": "Something else", "free_text": true } ] },
+        { "id": "Q17", "type": "long_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Ta passion, ton dada, ton truc à toi", "en": "Your passion, your thing, your obsession" } },
+        { "id": "Q18", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Un talent caché ? (le karaoké compte)", "en": "A hidden talent? (karaoke counts)" } },
+        { "id": "Q19", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Ton spot préféré… enfin, celui que tu veux bien partager", "en": "Your favourite spot… well, the one you're willing to share" },
+          "placeholder": { "fr": "une plage, un resto, un coin de l'île", "en": "a beach, a restaurant, a corner of the island" } },
+        { "id": "Q20", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Ce que tu rêves d'apprendre ou de tester ici", "en": "What you're dying to learn or try here" },
+          "placeholder": { "fr": "le kite, le séga, la cuisine créole", "en": "kitesurfing, sega dancing, Creole cooking" } }
+      ]
+    },
+    {
+      "id": "p5",
+      "title": { "fr": "Ce que tu viens chercher", "en": "What you're here for" },
+      "done_message": { "fr": "Bien reçu, on s'occupe du reste !", "en": "Message received, we'll do the rest!" },
+      "questions": [
+        { "id": "Q21", "type": "multi", "visibility": "event",
+          "label": { "fr": "Sur KiTwa, tu aimerais…", "en": "On KiTwa, you'd like to…" },
+          "options": [
+            { "id": "meet", "fr": "Rencontrer du monde", "en": "Meet new people" },
+            { "id": "activities", "fr": "Partager des activités (sorties, sport, art, tout ce qui bouge)", "en": "Share activities (outings, sport, art, anything that moves)" },
+            { "id": "pro", "fr": "Parler pro", "en": "Talk business" },
+            { "id": "news", "fr": "Refaire le monde sur l'actu", "en": "Put the world to rights" },
+            { "id": "other", "fr": "Autre", "en": "Something else", "free_text": true } ] },
+        { "id": "Q28", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Qui tu aimerais rencontrer ?", "en": "Who would you love to meet?" },
+          "placeholder": { "fr": "des gens qui jouent au padel", "en": "people who play padel" } },
+        { "id": "Q22", "type": "multi", "visibility": "contacts",
+          "label": { "fr": "Plutôt dispo quand ?", "en": "When are you usually free?" },
+          "options": [
+            { "id": "weekdays", "fr": "En semaine", "en": "Weekdays" },
+            { "id": "evenings", "fr": "Le soir", "en": "Evenings" },
+            { "id": "weekends", "fr": "Le week-end", "en": "Weekends" },
+            { "id": "sunny", "fr": "Dès qu'il y a du soleil (donc tout le temps)", "en": "Whenever the sun's out (so, always)" } ] },
+        { "id": "Q23", "type": "multi", "visibility": "event",
+          "label": { "fr": "Tu peux dépanner un nouvel arrivant sur…", "en": "You could help a newcomer with…" },
+          "options": [
+            { "id": "housing", "fr": "Logement", "en": "Housing" },
+            { "id": "schools", "fr": "Écoles", "en": "Schools" },
+            { "id": "paperwork", "fr": "Démarches", "en": "Paperwork" },
+            { "id": "car", "fr": "Voiture", "en": "Getting a car" },
+            { "id": "tips", "fr": "Bons plans", "en": "Insider tips" },
+            { "id": "newbie", "fr": "Pas encore, je débarque", "en": "Not yet, I've just landed" } ] },
+        { "id": "Q24", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Ton conseil d'ancien (même si tu es là depuis 3 mois)", "en": "Your old-timer advice (even if you've been here 3 months)" } }
+      ]
+    },
+    {
+      "id": "p6",
+      "title": { "fr": "Pour qu'on te reconnaisse, et le mot de la fin", "en": "So people recognise you, and the last word" },
+      "done_message": { "fr": "Ta fiche est au top !", "en": "Your card is looking great!" },
+      "questions": [
+        { "id": "Q25", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Le détail qui fait qu'on te repère en soirée", "en": "The detail that makes you easy to spot at a party" },
+          "placeholder": { "fr": "toujours en chapeau de paille", "en": "always in a straw hat" } },
+        { "id": "Q26", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "Lance-moi sur ce sujet et je parle toute la nuit", "en": "Get me started on this and I'll talk all night" } },
+        { "id": "Q27", "type": "short_text", "max": 200, "visibility": "event",
+          "label": { "fr": "L'anecdote que tu ressors à chaque dîner", "en": "The story you tell at every dinner party" } }
+      ],
+      "free_space": {
+        "id": "about_me", "max": 1000, "visibility": "event",
+        "label": { "fr": "À toi la parole", "en": "Over to you" },
+        "prompts": {
+          "fr": ["Mes amis disent de moi que…", "Mon projet du moment…", "Ce que j'aimerais partager à Maurice…"],
+          "en": ["My friends say I'm…", "What I'm working on right now…", "What I'd love to share in Mauritius…"] } }
+    }
+  ],
+  "gauge": {
+    "fr": ["Ta fiche prend des couleurs", "Encore une page et tu es inratable", "Ta fiche est au top !"],
+    "en": ["Your card is coming to life", "One more page and you'll be unmissable", "Your card is looking great!"]
+  },
+  "badge": { "threshold_answers": 20, "fr": "Fiche au top", "en": "Top card" },
+  "default_highlighted": ["Q25", "Q16"]
+}
