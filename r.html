@@ -28,6 +28,8 @@
     display: block; padding: 16px; border-radius: 14px; background: var(--coral);
     color: #fff; font-weight: 700; text-decoration: none; margin: 8px 0 24px;
   }
+  .notice { padding: 14px 16px; border-radius: 12px; background: var(--lagoon); text-align: left; }
+  #install a { color: var(--turquoise-text); }
   [hidden] { display: none !important; }
   .second { background: transparent; color: var(--navy); border: 2px solid var(--navy); }
   .help { color: var(--text-2); font-size: 15px; text-align: left; }
@@ -45,8 +47,12 @@
   <p data-fr="Ta connexion se termine toute seule dès que KiTwa est ouverte." data-en="We'll finish signing you in as soon as KiTwa is open.">Ta connexion se termine toute seule dès que KiTwa est ouverte.</p>
 
   <p id="helpIphone" hidden data-fr="KiTwa est sur ton écran d'accueil ? Ouvre-la avec son icône. Sinon, touche le bouton." data-en="Is KiTwa on your Home Screen? Open it from its icon. If not, tap the button.">KiTwa est sur ton écran d'accueil ? Ouvre-la avec son icône. Sinon, touche le bouton.</p>
-  <a class="button" id="open" href="kitwa://kitwa/retour" hidden data-fr="Ouvrir l'app KiTwa" data-en="Open the KiTwa app">Ouvrir l'app KiTwa</a>
-  <a class="button second" href="app/" data-fr="Continuer dans le navigateur" data-en="Carry on in the browser">Continuer dans le navigateur</a>
+  <p class="notice" id="absent" role="status" hidden data-fr="L'app KiTwa ne s'est pas ouverte : elle n'est sans doute pas installée sur ce téléphone, ou pas à jour. Continue dans le navigateur, ta connexion t'y attend si tu l'as commencée là." data-en="The KiTwa app didn't open: it's probably not installed on this phone, or not up to date. Carry on in the browser, where your sign-in is waiting if that's where you started.">L'app KiTwa ne s'est pas ouverte.</p>
+  <div id="buttons">
+    <a class="button" id="open" href="kitwa://kitwa/retour" hidden data-fr="Ouvrir l'app KiTwa" data-en="Open the KiTwa app">Ouvrir l'app KiTwa</a>
+    <a class="button second" id="web" href="app/" data-fr="Continuer dans le navigateur" data-en="Carry on in the browser">Continuer dans le navigateur</a>
+  </div>
+  <p id="install" hidden><a href="i.html" data-fr="Installer l'app KiTwa" data-en="Install the KiTwa app">Installer l'app KiTwa</a></p>
   <p class="help" id="helpAndroid" hidden data-fr="Rien ne se passe ? Reviens à KiTwa par la liste des apps ouvertes : ta connexion t'attend." data-en="Nothing happening? Switch back to KiTwa from your open apps: your sign-in is waiting.">Rien ne se passe ? Reviens à KiTwa par la liste des apps ouvertes : ta connexion t'attend.</p>
 
   <hr>
@@ -57,8 +63,49 @@
   const iphone = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const android = /Android/.test(navigator.userAgent);
-  document.getElementById('open').hidden = !android;
-  document.getElementById('helpAndroid').hidden = !android;
+  const open = document.getElementById('open');
+  const web = document.getElementById('web');
+
+  // L'app web est à la même adresse : si une connexion y est en cours, ou si
+  // on y est déjà connecté, c'est là qu'il faut revenir. On regarde seulement
+  // si ces clés existent, jamais leur contenu.
+  let usedWeb = false;
+  try {
+    usedWeb = Object.keys(localStorage).some(k =>
+      k === 'flutter.pending_whatsapp_login' || /^(flutter\.)?sb-.+-auth-token$/.test(k));
+  } catch (e) { /* stockage refusé */ }
+
+  function preferWeb() {
+    web.classList.remove('second');
+    open.classList.add('second');
+    document.getElementById('buttons').prepend(web);
+  }
+  // L'app n'est pas là : un bouton qui ne fait rien ne le dirait pas.
+  function appAbsent() {
+    preferWeb();
+    document.getElementById('absent').hidden = false;
+    document.getElementById('install').hidden = false;
+    document.getElementById('helpAndroid').hidden = true;
+  }
+
+  open.hidden = !android;
+  document.getElementById('helpAndroid').hidden = !android || usedWeb;
+  if (usedWeb) {
+    preferWeb();
+    web.dataset.fr = 'Revenir dans KiTwa';
+    web.dataset.en = 'Back to KiTwa';
+  }
+  if (android) {
+    // Le navigateur revient ici si l'app n'est pas installée.
+    const back = new URL('r.html?absent=1', location.href).href;
+    open.href = 'intent://kitwa/retour#Intent;scheme=kitwa;package=mu.kitwa.kitwa;' +
+      'S.browser_fallback_url=' + encodeURIComponent(back) + ';end';
+    if (new URLSearchParams(location.search).has('absent')) appAbsent();
+    // Filet pour les navigateurs qui ignorent le retour ci-dessus.
+    open.addEventListener('click', () => {
+      setTimeout(() => { if (!document.hidden && document.hasFocus()) appAbsent(); }, 2500);
+    });
+  }
   document.getElementById('helpIphone').hidden = !iphone;
 
   let lang = (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
